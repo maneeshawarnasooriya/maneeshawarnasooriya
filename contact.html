@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luméa Salon Studio | Booking</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+    <a href="index.html" class="logo">Luméa</a>
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <nav class="nav" id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Booking</a>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span>Book Now</span>
+    <h1>Reserve your salon appointment.</h1>
+</section>
+
+<section class="section contact-layout">
+    <form id="bookingForm" class="booking-form">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <input type="tel" name="phone" placeholder="Phone Number" required />
+
+        <select name="service" required>
+            <option value="">Select Service</option>
+            <option>Hair Styling</option>
+            <option>Bridal Makeup</option>
+            <option>Facial Treatment</option>
+            <option>Manicure</option>
+            <option>Pedicure</option>
+        </select>
+
+        <input type="date" name="date" required />
+        <textarea name="message" placeholder="Special Message"></textarea>
+
+        <button type="submit" class="btn primary">Submit Booking</button>
+        <p id="formMessage"></p>
+    </form>
+
+    <div class="contact-info">
+        <h3>Contact Details</h3>
+        <p><strong>Phone:</strong> +94 77 000 0000</p>
+        <p><strong>Email:</strong> hello@lumeasalon.lk</p>
+        <p><strong>Location:</strong> Colombo, Sri Lanka</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Luméa Salon Studio. All Rights Reserved.</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
